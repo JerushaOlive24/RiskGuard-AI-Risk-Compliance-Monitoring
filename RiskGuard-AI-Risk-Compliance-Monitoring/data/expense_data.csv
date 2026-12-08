@@ -1,0 +1,513 @@
+Expense_ID,Employee_ID,Department,Expense_Category,Amount,Expense_Date,Receipt_Available,Approval_Status,Payment_Method,Policy_Limit
+EXP0001,EMP148,Finance,Travel,8524,2026-01-13,Yes,Rejected,Credit Card,15000
+EXP0002,EMP138,Sales,Office Supplies,1541,2026-02-14,Yes,Pending,Credit Card,5000
+EXP0003,EMP102,Marketing,Office Supplies,7015,2026-11-05,Yes,Rejected,Cash,5000
+EXP0004,EMP129,Marketing,Transport,9615,2026-04-23,Yes,Pending,Credit Card,2000
+EXP0005,EMP118,HR,Transport,7555,2026-06-24,No,Approved,Credit Card,2000
+EXP0006,EMP107,Finance,Travel,11770,2026-07-14,Yes,Pending,Cash,15000
+EXP0007,EMP108,Sales,Transport,3082,2026-10-02,Yes,Rejected,Cash,2000
+EXP0008,EMP113,IT,Accommodation,2001,2026-10-23,Yes,Approved,Credit Card,10000
+EXP0009,EMP125,Finance,Food,15357,2026-02-21,Yes,Approved,Credit Card,3000
+EXP0010,EMP114,Finance,Accommodation,2839,2026-07-01,Yes,Pending,Cash,10000
+EXP0011,EMP130,Sales,Food,9345,2026-03-25,No,Rejected,Cash,3000
+EXP0012,EMP144,Finance,Office Supplies,2332,2026-04-23,Yes,Pending,Debit Card,5000
+EXP0013,EMP105,HR,Transport,19085,2026-05-18,Yes,Approved,Credit Card,2000
+EXP0014,EMP142,Sales,Transport,5181,2026-07-22,Yes,Pending,Cash,2000
+EXP0015,EMP117,Marketing,Office Supplies,14538,2026-10-03,Yes,Approved,Debit Card,5000
+EXP0016,EMP133,Sales,Food,3478,2026-03-12,Yes,Pending,Credit Card,3000
+EXP0017,EMP139,IT,Food,13108,2026-08-05,Yes,Approved,Cash,3000
+EXP0018,EMP101,IT,Accommodation,18095,2026-10-11,Yes,Rejected,Debit Card,10000
+EXP0019,EMP128,HR,Travel,15367,2026-05-31,Yes,Rejected,Cash,15000
+EXP0020,EMP149,HR,Accommodation,17135,2026-09-14,No,Rejected,Debit Card,10000
+EXP0021,EMP113,HR,Office Supplies,12752,2026-11-08,Yes,Rejected,Cash,5000
+EXP0022,EMP121,Sales,Travel,1138,2026-11-03,Yes,Approved,Debit Card,15000
+EXP0023,EMP116,Marketing,Food,3080,2026-01-30,Yes,Approved,Credit Card,3000
+EXP0024,EMP109,Sales,Office Supplies,18515,2026-03-06,Yes,Rejected,Cash,5000
+EXP0025,EMP135,HR,Transport,10714,2026-04-19,Yes,Rejected,Cash,2000
+EXP0026,EMP134,Sales,Accommodation,4465,2026-08-13,Yes,Pending,Debit Card,10000
+EXP0027,EMP136,HR,Travel,19782,2026-10-29,Yes,Pending,Cash,15000
+EXP0028,EMP105,IT,Travel,11327,2026-04-28,Yes,Pending,Debit Card,15000
+EXP0029,EMP135,HR,Transport,19211,2026-04-20,Yes,Pending,Debit Card,2000
+EXP0030,EMP107,IT,Transport,14624,2026-04-08,Yes,Approved,Debit Card,2000
+EXP0031,EMP107,IT,Travel,13693,2026-11-27,Yes,Pending,Credit Card,15000
+EXP0032,EMP135,Sales,Food,5093,2026-04-08,Yes,Approved,Debit Card,3000
+EXP0033,EMP129,Marketing,Food,3708,2026-02-08,Yes,Rejected,Credit Card,3000
+EXP0034,EMP111,Sales,Travel,16413,2026-05-02,Yes,Approved,Credit Card,15000
+EXP0035,EMP101,Sales,Food,9190,2026-07-14,No,Approved,Debit Card,3000
+EXP0036,EMP143,Sales,Transport,5572,2026-10-12,Yes,Pending,Credit Card,2000
+EXP0037,EMP104,Finance,Office Supplies,2373,2026-10-05,Yes,Approved,Cash,5000
+EXP0038,EMP104,Marketing,Office Supplies,3125,2026-03-22,Yes,Pending,Cash,5000
+EXP0039,EMP126,IT,Travel,19167,2026-05-01,Yes,Rejected,Credit Card,15000
+EXP0040,EMP127,Marketing,Office Supplies,19021,2026-02-11,Yes,Approved,Credit Card,5000
+EXP0041,EMP117,Sales,Accommodation,4788,2026-05-03,Yes,Approved,Debit Card,10000
+EXP0042,EMP101,Sales,Accommodation,18948,2026-02-07,No,Pending,Cash,10000
+EXP0043,EMP117,HR,Food,11936,2026-09-17,Yes,Pending,Debit Card,3000
+EXP0044,EMP129,Marketing,Accommodation,10412,2026-03-22,Yes,Rejected,Cash,10000
+EXP0045,EMP120,IT,Travel,4900,2026-10-11,Yes,Pending,Cash,15000
+EXP0046,EMP118,Finance,Office Supplies,7401,2026-03-21,Yes,Pending,Cash,5000
+EXP0047,EMP132,Finance,Accommodation,2164,2026-09-16,Yes,Approved,Debit Card,10000
+EXP0048,EMP122,HR,Travel,9083,2026-01-02,Yes,Approved,Cash,15000
+EXP0049,EMP101,IT,Transport,2965,2026-10-15,No,Rejected,Credit Card,2000
+EXP0050,EMP124,Marketing,Office Supplies,18605,2026-01-19,Yes,Pending,Credit Card,5000
+EXP0051,EMP103,Finance,Accommodation,7383,2026-07-06,Yes,Rejected,Credit Card,10000
+EXP0052,EMP127,Marketing,Accommodation,5564,2026-10-14,No,Pending,Credit Card,10000
+EXP0053,EMP102,HR,Food,11385,2026-07-31,Yes,Approved,Cash,3000
+EXP0054,EMP111,IT,Food,13035,2026-05-17,Yes,Approved,Credit Card,3000
+EXP0055,EMP123,Finance,Food,7957,2026-08-24,Yes,Rejected,Credit Card,3000
+EXP0056,EMP118,IT,Transport,9646,2026-06-18,Yes,Rejected,Debit Card,2000
+EXP0057,EMP102,IT,Office Supplies,9059,2026-06-19,Yes,Approved,Credit Card,5000
+EXP0058,EMP128,Finance,Travel,10778,2026-11-02,Yes,Rejected,Credit Card,15000
+EXP0059,EMP113,Finance,Transport,1954,2026-10-23,Yes,Pending,Cash,2000
+EXP0060,EMP124,Sales,Office Supplies,2792,2026-04-11,No,Approved,Cash,5000
+EXP0061,EMP147,Finance,Accommodation,17117,2026-03-05,Yes,Approved,Debit Card,10000
+EXP0062,EMP136,HR,Transport,6786,2026-06-01,Yes,Approved,Cash,2000
+EXP0063,EMP137,Finance,Food,13806,2026-11-12,Yes,Pending,Debit Card,3000
+EXP0064,EMP128,Marketing,Accommodation,11059,2026-04-18,Yes,Approved,Cash,10000
+EXP0065,EMP131,HR,Food,3278,2026-09-19,Yes,Rejected,Cash,3000
+EXP0066,EMP106,HR,Office Supplies,10671,2026-06-21,Yes,Pending,Credit Card,5000
+EXP0067,EMP116,Sales,Travel,2886,2026-01-24,Yes,Rejected,Cash,15000
+EXP0068,EMP132,Sales,Food,8494,2026-07-16,Yes,Rejected,Credit Card,3000
+EXP0069,EMP115,HR,Travel,17472,2026-08-06,Yes,Rejected,Credit Card,15000
+EXP0070,EMP109,Sales,Travel,17904,2026-08-22,No,Rejected,Debit Card,15000
+EXP0071,EMP147,Marketing,Transport,14483,2026-11-10,Yes,Rejected,Debit Card,2000
+EXP0072,EMP129,Finance,Food,8601,2026-09-01,Yes,Approved,Cash,3000
+EXP0073,EMP116,Finance,Transport,14913,2026-11-17,Yes,Approved,Credit Card,2000
+EXP0074,EMP121,Marketing,Accommodation,3140,2026-06-21,Yes,Pending,Debit Card,10000
+EXP0075,EMP105,Sales,Food,13856,2026-04-20,Yes,Approved,Debit Card,3000
+EXP0076,EMP127,Sales,Travel,19639,2026-04-16,No,Pending,Cash,15000
+EXP0077,EMP101,Finance,Transport,10284,2026-09-02,Yes,Approved,Cash,2000
+EXP0078,EMP115,Sales,Office Supplies,7690,2026-11-05,Yes,Approved,Credit Card,5000
+EXP0079,EMP143,Sales,Transport,5908,2026-06-22,Yes,Pending,Cash,2000
+EXP0080,EMP126,Marketing,Office Supplies,18993,2026-01-14,Yes,Pending,Cash,5000
+EXP0081,EMP130,HR,Transport,2147,2026-03-11,Yes,Approved,Credit Card,2000
+EXP0082,EMP122,Sales,Transport,9617,2026-06-17,Yes,Approved,Debit Card,2000
+EXP0083,EMP102,Marketing,Travel,2206,2026-08-29,No,Approved,Credit Card,15000
+EXP0084,EMP149,IT,Travel,8602,2026-01-21,Yes,Pending,Cash,15000
+EXP0085,EMP109,Sales,Food,4248,2026-05-03,Yes,Pending,Debit Card,3000
+EXP0086,EMP111,Marketing,Accommodation,4253,2026-07-08,Yes,Pending,Debit Card,10000
+EXP0087,EMP102,Finance,Travel,19367,2026-10-24,Yes,Approved,Debit Card,15000
+EXP0088,EMP138,HR,Food,3839,2026-02-08,Yes,Approved,Cash,3000
+EXP0089,EMP137,IT,Office Supplies,11877,2026-03-03,Yes,Rejected,Debit Card,5000
+EXP0090,EMP142,Finance,Travel,914,2026-09-17,Yes,Approved,Credit Card,15000
+EXP0091,EMP141,Sales,Transport,5513,2026-07-05,Yes,Rejected,Cash,2000
+EXP0092,EMP135,Sales,Accommodation,15732,2026-11-12,Yes,Rejected,Cash,10000
+EXP0093,EMP116,IT,Accommodation,9639,2026-06-15,Yes,Pending,Debit Card,10000
+EXP0094,EMP143,Sales,Office Supplies,11523,2026-11-09,Yes,Approved,Credit Card,5000
+EXP0095,EMP123,Finance,Transport,11652,2026-04-19,Yes,Rejected,Cash,2000
+EXP0096,EMP101,Marketing,Accommodation,6760,2026-10-12,Yes,Rejected,Debit Card,10000
+EXP0097,EMP149,HR,Transport,16100,2026-10-12,Yes,Approved,Debit Card,2000
+EXP0098,EMP119,HR,Travel,13751,2026-02-17,Yes,Approved,Cash,15000
+EXP0099,EMP131,Marketing,Office Supplies,17897,2026-07-08,Yes,Rejected,Cash,5000
+EXP0100,EMP145,Sales,Accommodation,9377,2026-06-30,Yes,Pending,Credit Card,10000
+EXP0101,EMP108,Marketing,Food,6566,2026-06-11,Yes,Rejected,Debit Card,3000
+EXP0102,EMP149,Marketing,Accommodation,9773,2026-10-29,No,Pending,Debit Card,10000
+EXP0103,EMP112,Finance,Food,963,2026-07-04,Yes,Pending,Debit Card,3000
+EXP0104,EMP136,Finance,Travel,4637,2026-01-28,Yes,Approved,Credit Card,15000
+EXP0105,EMP119,Sales,Travel,16186,2026-10-21,Yes,Pending,Credit Card,15000
+EXP0106,EMP108,IT,Accommodation,13630,2026-09-02,Yes,Rejected,Cash,10000
+EXP0107,EMP110,Marketing,Travel,10456,2026-03-19,Yes,Pending,Credit Card,15000
+EXP0108,EMP139,Marketing,Office Supplies,7895,2026-08-02,Yes,Approved,Debit Card,5000
+EXP0109,EMP138,Sales,Transport,10506,2026-06-02,Yes,Pending,Cash,2000
+EXP0110,EMP141,HR,Travel,9171,2026-04-17,Yes,Pending,Credit Card,15000
+EXP0111,EMP105,HR,Food,587,2026-10-10,Yes,Rejected,Cash,3000
+EXP0112,EMP103,HR,Transport,9940,2026-05-30,Yes,Rejected,Debit Card,2000
+EXP0113,EMP117,Marketing,Travel,6982,2026-04-30,Yes,Rejected,Credit Card,15000
+EXP0114,EMP110,IT,Food,2454,2026-05-17,Yes,Approved,Cash,3000
+EXP0115,EMP129,IT,Office Supplies,15858,2026-05-28,Yes,Rejected,Debit Card,5000
+EXP0116,EMP135,Sales,Accommodation,14844,2026-09-14,Yes,Pending,Debit Card,10000
+EXP0117,EMP117,IT,Accommodation,3492,2026-11-06,Yes,Rejected,Cash,10000
+EXP0118,EMP149,Finance,Office Supplies,19382,2026-01-11,Yes,Pending,Debit Card,5000
+EXP0119,EMP118,HR,Office Supplies,19680,2026-08-15,Yes,Approved,Credit Card,5000
+EXP0120,EMP127,Finance,Transport,11020,2026-06-28,Yes,Pending,Debit Card,2000
+EXP0121,EMP119,Sales,Transport,18525,2026-09-11,Yes,Pending,Debit Card,2000
+EXP0122,EMP108,Sales,Accommodation,17362,2026-06-15,Yes,Pending,Cash,10000
+EXP0123,EMP127,IT,Office Supplies,6646,2026-08-25,Yes,Rejected,Debit Card,5000
+EXP0124,EMP114,Finance,Transport,18496,2026-01-27,Yes,Approved,Debit Card,2000
+EXP0125,EMP102,Marketing,Transport,8341,2026-03-04,Yes,Approved,Cash,2000
+EXP0126,EMP127,IT,Travel,7862,2026-10-10,No,Pending,Debit Card,15000
+EXP0127,EMP132,Finance,Travel,17174,2026-03-20,Yes,Approved,Debit Card,15000
+EXP0128,EMP130,Marketing,Transport,5239,2026-05-05,Yes,Rejected,Cash,2000
+EXP0129,EMP118,Sales,Food,11637,2026-02-05,No,Rejected,Debit Card,3000
+EXP0130,EMP147,Finance,Travel,19732,2026-05-25,Yes,Rejected,Debit Card,15000
+EXP0131,EMP135,Sales,Food,11809,2026-08-17,Yes,Rejected,Debit Card,3000
+EXP0132,EMP113,HR,Transport,19236,2026-06-14,Yes,Approved,Credit Card,2000
+EXP0133,EMP146,Sales,Accommodation,13151,2026-08-31,No,Rejected,Credit Card,10000
+EXP0134,EMP109,Marketing,Transport,19839,2026-01-19,Yes,Pending,Debit Card,2000
+EXP0135,EMP130,IT,Travel,5223,2026-09-27,Yes,Rejected,Credit Card,15000
+EXP0136,EMP117,Finance,Travel,13524,2026-08-29,Yes,Approved,Cash,15000
+EXP0137,EMP121,Sales,Office Supplies,18228,2026-07-14,Yes,Pending,Credit Card,5000
+EXP0138,EMP148,IT,Accommodation,14720,2026-04-27,No,Rejected,Cash,10000
+EXP0139,EMP111,Finance,Travel,1448,2026-08-16,Yes,Pending,Debit Card,15000
+EXP0140,EMP128,HR,Accommodation,8501,2026-07-11,Yes,Rejected,Cash,10000
+EXP0141,EMP112,IT,Food,13035,2026-03-29,Yes,Pending,Debit Card,3000
+EXP0142,EMP115,Sales,Office Supplies,8822,2026-03-15,Yes,Rejected,Credit Card,5000
+EXP0143,EMP144,Marketing,Transport,5676,2026-05-28,Yes,Approved,Cash,2000
+EXP0144,EMP128,Finance,Accommodation,15469,2026-11-24,Yes,Pending,Debit Card,10000
+EXP0145,EMP116,Sales,Transport,19240,2026-02-24,Yes,Approved,Cash,2000
+EXP0146,EMP143,Sales,Accommodation,9494,2026-01-12,Yes,Rejected,Cash,10000
+EXP0147,EMP148,Sales,Travel,9878,2026-11-07,Yes,Pending,Cash,15000
+EXP0148,EMP141,HR,Accommodation,8712,2026-04-23,Yes,Rejected,Cash,10000
+EXP0149,EMP107,IT,Food,10623,2026-11-18,Yes,Pending,Cash,3000
+EXP0150,EMP106,Finance,Accommodation,11205,2026-03-09,Yes,Pending,Credit Card,10000
+EXP0151,EMP124,Marketing,Food,16942,2026-10-04,No,Pending,Debit Card,3000
+EXP0152,EMP148,Finance,Transport,4273,2026-06-01,Yes,Pending,Credit Card,2000
+EXP0153,EMP136,Finance,Food,3459,2026-07-23,Yes,Pending,Debit Card,3000
+EXP0154,EMP130,Finance,Office Supplies,9090,2026-03-05,Yes,Rejected,Debit Card,5000
+EXP0155,EMP131,IT,Travel,18896,2026-04-30,Yes,Rejected,Credit Card,15000
+EXP0156,EMP130,Finance,Travel,13879,2026-11-22,Yes,Pending,Credit Card,15000
+EXP0157,EMP108,IT,Accommodation,8193,2026-09-10,Yes,Pending,Debit Card,10000
+EXP0158,EMP143,Marketing,Transport,14233,2026-07-09,Yes,Rejected,Credit Card,2000
+EXP0159,EMP132,Marketing,Transport,13873,2026-02-20,No,Approved,Credit Card,2000
+EXP0160,EMP129,Sales,Accommodation,8236,2026-04-22,Yes,Pending,Cash,10000
+EXP0161,EMP142,Finance,Accommodation,2484,2026-10-06,Yes,Pending,Credit Card,10000
+EXP0162,EMP143,HR,Transport,1199,2026-02-16,Yes,Approved,Credit Card,2000
+EXP0163,EMP114,IT,Food,18660,2026-10-17,Yes,Pending,Credit Card,3000
+EXP0164,EMP139,IT,Accommodation,9585,2026-03-17,Yes,Pending,Credit Card,10000
+EXP0165,EMP112,IT,Office Supplies,1344,2026-05-09,Yes,Approved,Credit Card,5000
+EXP0166,EMP102,HR,Office Supplies,9195,2026-06-15,Yes,Rejected,Debit Card,5000
+EXP0167,EMP148,IT,Office Supplies,16105,2026-02-28,Yes,Approved,Cash,5000
+EXP0168,EMP129,Marketing,Office Supplies,7759,2026-02-25,No,Pending,Cash,5000
+EXP0169,EMP130,IT,Office Supplies,2493,2026-06-04,No,Approved,Debit Card,5000
+EXP0170,EMP146,Sales,Travel,2908,2026-09-09,Yes,Approved,Cash,15000
+EXP0171,EMP109,Finance,Food,19681,2026-02-03,Yes,Approved,Debit Card,3000
+EXP0172,EMP119,Sales,Office Supplies,17065,2026-09-29,Yes,Pending,Cash,5000
+EXP0173,EMP147,HR,Travel,14592,2026-10-10,Yes,Pending,Debit Card,15000
+EXP0174,EMP126,Sales,Accommodation,3615,2026-08-21,Yes,Approved,Cash,10000
+EXP0175,EMP110,Sales,Accommodation,2699,2026-07-11,Yes,Pending,Credit Card,10000
+EXP0176,EMP148,Finance,Transport,4763,2026-02-19,Yes,Rejected,Cash,2000
+EXP0177,EMP143,IT,Office Supplies,13961,2026-06-18,Yes,Rejected,Debit Card,5000
+EXP0178,EMP139,Finance,Travel,12022,2026-05-28,Yes,Rejected,Credit Card,15000
+EXP0179,EMP115,IT,Food,11972,2026-09-04,Yes,Approved,Credit Card,3000
+EXP0180,EMP115,Sales,Accommodation,18881,2026-10-21,No,Rejected,Cash,10000
+EXP0181,EMP139,Finance,Office Supplies,1448,2026-01-14,Yes,Rejected,Debit Card,5000
+EXP0182,EMP101,HR,Accommodation,5194,2026-06-29,Yes,Approved,Credit Card,10000
+EXP0183,EMP102,IT,Food,17882,2026-11-21,Yes,Approved,Debit Card,3000
+EXP0184,EMP124,Finance,Accommodation,11129,2026-03-22,Yes,Rejected,Cash,10000
+EXP0185,EMP110,HR,Travel,2130,2026-01-27,Yes,Approved,Debit Card,15000
+EXP0186,EMP139,Sales,Transport,14071,2026-09-06,Yes,Rejected,Credit Card,2000
+EXP0187,EMP108,Finance,Accommodation,19935,2026-08-09,Yes,Rejected,Debit Card,10000
+EXP0188,EMP126,Marketing,Travel,2295,2026-04-23,Yes,Approved,Credit Card,15000
+EXP0189,EMP119,Finance,Food,4431,2026-05-11,Yes,Rejected,Debit Card,3000
+EXP0190,EMP125,Marketing,Food,8040,2026-03-08,Yes,Rejected,Debit Card,3000
+EXP0191,EMP148,IT,Travel,14794,2026-07-23,Yes,Pending,Debit Card,15000
+EXP0192,EMP137,Sales,Office Supplies,14186,2026-08-08,Yes,Approved,Credit Card,5000
+EXP0193,EMP140,Sales,Accommodation,12357,2026-03-29,Yes,Pending,Credit Card,10000
+EXP0194,EMP126,Marketing,Transport,3077,2026-10-29,Yes,Approved,Cash,2000
+EXP0195,EMP122,HR,Accommodation,3002,2026-04-24,Yes,Pending,Cash,10000
+EXP0196,EMP150,Finance,Office Supplies,12004,2026-04-10,Yes,Rejected,Credit Card,5000
+EXP0197,EMP110,Finance,Food,6964,2026-02-22,Yes,Pending,Cash,3000
+EXP0198,EMP150,Sales,Travel,15702,2026-04-01,Yes,Rejected,Debit Card,15000
+EXP0199,EMP141,Marketing,Office Supplies,11090,2026-11-26,Yes,Rejected,Debit Card,5000
+EXP0200,EMP105,Sales,Food,14990,2026-08-14,Yes,Approved,Cash,3000
+EXP0201,EMP133,IT,Travel,10671,2026-06-30,Yes,Pending,Credit Card,15000
+EXP0202,EMP105,IT,Accommodation,19966,2026-05-27,Yes,Approved,Cash,10000
+EXP0203,EMP129,Marketing,Office Supplies,6668,2026-01-22,Yes,Approved,Cash,5000
+EXP0204,EMP129,IT,Food,11753,2026-02-01,No,Pending,Cash,3000
+EXP0205,EMP116,Sales,Food,14898,2026-01-21,Yes,Rejected,Credit Card,3000
+EXP0206,EMP119,Sales,Accommodation,13894,2026-07-10,Yes,Rejected,Cash,10000
+EXP0207,EMP142,Finance,Travel,2659,2026-11-20,Yes,Rejected,Cash,15000
+EXP0208,EMP117,Marketing,Transport,5427,2026-05-26,Yes,Rejected,Cash,2000
+EXP0209,EMP120,Sales,Food,4725,2026-06-29,Yes,Pending,Debit Card,3000
+EXP0210,EMP142,Finance,Office Supplies,4687,2026-07-12,Yes,Rejected,Cash,5000
+EXP0211,EMP142,Sales,Office Supplies,17162,2026-02-17,Yes,Approved,Debit Card,5000
+EXP0212,EMP122,Sales,Food,6791,2026-04-20,Yes,Pending,Credit Card,3000
+EXP0213,EMP107,Marketing,Travel,18187,2026-06-01,Yes,Rejected,Credit Card,15000
+EXP0214,EMP109,Marketing,Accommodation,12844,2026-11-13,Yes,Pending,Cash,10000
+EXP0215,EMP147,Sales,Office Supplies,1931,2026-03-26,Yes,Rejected,Cash,5000
+EXP0216,EMP140,Finance,Food,15210,2026-08-16,Yes,Pending,Debit Card,3000
+EXP0217,EMP124,Marketing,Transport,14937,2026-04-10,Yes,Approved,Debit Card,2000
+EXP0218,EMP127,HR,Office Supplies,7043,2026-09-28,Yes,Pending,Debit Card,5000
+EXP0219,EMP131,Finance,Travel,18671,2026-11-25,No,Rejected,Cash,15000
+EXP0220,EMP106,HR,Travel,9438,2026-05-26,Yes,Rejected,Credit Card,15000
+EXP0221,EMP115,Sales,Transport,11955,2026-02-16,No,Approved,Credit Card,2000
+EXP0222,EMP124,HR,Transport,13153,2026-09-15,No,Approved,Credit Card,2000
+EXP0223,EMP107,Finance,Travel,5285,2026-06-13,Yes,Approved,Debit Card,15000
+EXP0224,EMP129,Marketing,Food,672,2026-08-29,No,Pending,Debit Card,3000
+EXP0225,EMP136,Marketing,Food,17794,2026-03-18,Yes,Approved,Credit Card,3000
+EXP0226,EMP104,HR,Accommodation,14256,2026-03-04,Yes,Rejected,Debit Card,10000
+EXP0227,EMP132,Marketing,Travel,18065,2026-02-26,Yes,Rejected,Cash,15000
+EXP0228,EMP119,Sales,Food,551,2026-03-15,Yes,Pending,Cash,3000
+EXP0229,EMP143,IT,Transport,17653,2026-04-06,No,Pending,Cash,2000
+EXP0230,EMP133,Marketing,Office Supplies,1166,2026-09-17,Yes,Approved,Credit Card,5000
+EXP0231,EMP117,IT,Transport,12201,2026-07-11,Yes,Approved,Credit Card,2000
+EXP0232,EMP148,Finance,Travel,4871,2026-10-25,Yes,Rejected,Debit Card,15000
+EXP0233,EMP145,Sales,Food,6472,2026-08-26,Yes,Pending,Cash,3000
+EXP0234,EMP119,HR,Transport,1935,2026-01-19,Yes,Pending,Debit Card,2000
+EXP0235,EMP126,Marketing,Accommodation,16012,2026-09-21,Yes,Rejected,Credit Card,10000
+EXP0236,EMP150,IT,Accommodation,11376,2026-07-02,Yes,Approved,Debit Card,10000
+EXP0237,EMP125,Finance,Transport,6621,2026-08-14,Yes,Approved,Debit Card,2000
+EXP0238,EMP106,Sales,Office Supplies,3086,2026-05-17,Yes,Pending,Cash,5000
+EXP0239,EMP107,IT,Accommodation,11245,2026-06-14,Yes,Approved,Debit Card,10000
+EXP0240,EMP111,Sales,Office Supplies,12019,2026-08-07,Yes,Rejected,Debit Card,5000
+EXP0241,EMP118,IT,Office Supplies,2958,2026-08-11,Yes,Approved,Debit Card,5000
+EXP0242,EMP102,HR,Office Supplies,14858,2026-03-23,Yes,Pending,Credit Card,5000
+EXP0243,EMP125,Marketing,Accommodation,1561,2026-07-05,Yes,Rejected,Debit Card,10000
+EXP0244,EMP129,IT,Accommodation,19306,2026-07-10,Yes,Approved,Debit Card,10000
+EXP0245,EMP116,IT,Accommodation,1349,2026-05-23,Yes,Approved,Cash,10000
+EXP0246,EMP108,Finance,Transport,9029,2026-10-15,Yes,Pending,Cash,2000
+EXP0247,EMP113,IT,Accommodation,4947,2026-09-09,Yes,Approved,Credit Card,10000
+EXP0248,EMP144,Finance,Transport,11884,2026-02-14,Yes,Rejected,Cash,2000
+EXP0249,EMP111,HR,Accommodation,12345,2026-06-03,Yes,Pending,Credit Card,10000
+EXP0250,EMP132,IT,Food,12325,2026-05-02,Yes,Approved,Debit Card,3000
+EXP0251,EMP140,IT,Office Supplies,2654,2026-03-08,Yes,Rejected,Cash,5000
+EXP0252,EMP127,Sales,Transport,19338,2026-09-27,Yes,Approved,Cash,2000
+EXP0253,EMP130,Marketing,Travel,11789,2026-08-19,Yes,Rejected,Cash,15000
+EXP0254,EMP150,HR,Office Supplies,14676,2026-04-04,Yes,Pending,Credit Card,5000
+EXP0255,EMP120,HR,Office Supplies,5807,2026-03-20,Yes,Rejected,Credit Card,5000
+EXP0256,EMP119,IT,Accommodation,8711,2026-09-23,Yes,Rejected,Debit Card,10000
+EXP0257,EMP120,Marketing,Food,17981,2026-11-17,Yes,Rejected,Credit Card,3000
+EXP0258,EMP110,HR,Office Supplies,11563,2026-10-25,Yes,Rejected,Credit Card,5000
+EXP0259,EMP103,Marketing,Travel,9172,2026-02-11,Yes,Rejected,Debit Card,15000
+EXP0260,EMP102,Sales,Office Supplies,18377,2026-11-24,Yes,Approved,Debit Card,5000
+EXP0261,EMP120,Sales,Food,2891,2026-07-27,Yes,Pending,Debit Card,3000
+EXP0262,EMP130,HR,Transport,11647,2026-09-05,Yes,Approved,Cash,2000
+EXP0263,EMP126,HR,Accommodation,12641,2026-06-26,Yes,Pending,Debit Card,10000
+EXP0264,EMP108,Finance,Food,15232,2026-08-27,Yes,Pending,Credit Card,3000
+EXP0265,EMP140,Sales,Accommodation,8635,2026-07-16,No,Pending,Debit Card,10000
+EXP0266,EMP113,HR,Office Supplies,16827,2026-06-10,No,Approved,Debit Card,5000
+EXP0267,EMP102,IT,Accommodation,13385,2026-09-12,Yes,Pending,Credit Card,10000
+EXP0268,EMP104,IT,Office Supplies,9719,2026-06-30,Yes,Rejected,Cash,5000
+EXP0269,EMP135,IT,Transport,4022,2026-05-27,Yes,Approved,Cash,2000
+EXP0270,EMP124,IT,Accommodation,13626,2026-07-26,Yes,Rejected,Credit Card,10000
+EXP0271,EMP119,IT,Accommodation,13159,2026-10-11,Yes,Rejected,Debit Card,10000
+EXP0272,EMP108,HR,Office Supplies,3668,2026-11-09,Yes,Approved,Cash,5000
+EXP0273,EMP113,Marketing,Accommodation,17182,2026-03-15,Yes,Pending,Credit Card,10000
+EXP0274,EMP146,Finance,Travel,16023,2026-03-12,Yes,Pending,Cash,15000
+EXP0275,EMP121,Marketing,Office Supplies,10937,2026-03-13,Yes,Rejected,Cash,5000
+EXP0276,EMP122,Marketing,Accommodation,17202,2026-10-31,Yes,Rejected,Cash,10000
+EXP0277,EMP102,Finance,Accommodation,11354,2026-09-01,Yes,Approved,Cash,10000
+EXP0278,EMP102,Marketing,Accommodation,16051,2026-11-19,Yes,Rejected,Cash,10000
+EXP0279,EMP147,IT,Office Supplies,19620,2026-04-27,Yes,Rejected,Cash,5000
+EXP0280,EMP110,HR,Office Supplies,1534,2026-07-14,Yes,Rejected,Credit Card,5000
+EXP0281,EMP129,Finance,Food,14222,2026-01-10,Yes,Rejected,Credit Card,3000
+EXP0282,EMP150,Marketing,Transport,15953,2026-09-14,Yes,Rejected,Cash,2000
+EXP0283,EMP134,HR,Travel,18879,2026-03-12,Yes,Rejected,Debit Card,15000
+EXP0284,EMP121,HR,Office Supplies,15562,2026-07-12,No,Approved,Cash,5000
+EXP0285,EMP145,Finance,Accommodation,16365,2026-11-26,Yes,Pending,Debit Card,10000
+EXP0286,EMP115,Finance,Office Supplies,9970,2026-06-02,Yes,Rejected,Cash,5000
+EXP0287,EMP131,Finance,Transport,18866,2026-06-12,No,Rejected,Debit Card,2000
+EXP0288,EMP137,Marketing,Accommodation,12941,2026-03-04,Yes,Approved,Debit Card,10000
+EXP0289,EMP103,Finance,Food,3089,2026-05-29,Yes,Approved,Cash,3000
+EXP0290,EMP114,HR,Accommodation,18148,2026-09-03,Yes,Rejected,Cash,10000
+EXP0291,EMP107,Marketing,Accommodation,19729,2026-03-12,Yes,Pending,Cash,10000
+EXP0292,EMP141,HR,Office Supplies,2220,2026-04-26,Yes,Approved,Cash,5000
+EXP0293,EMP144,HR,Transport,669,2026-02-21,No,Pending,Debit Card,2000
+EXP0294,EMP142,HR,Transport,9912,2026-09-02,Yes,Rejected,Credit Card,2000
+EXP0295,EMP115,Marketing,Travel,1722,2026-10-21,No,Pending,Debit Card,15000
+EXP0296,EMP126,Sales,Food,6605,2026-01-19,No,Approved,Credit Card,3000
+EXP0297,EMP137,Marketing,Travel,4016,2026-06-02,No,Approved,Debit Card,15000
+EXP0298,EMP135,Marketing,Transport,16684,2026-11-25,Yes,Pending,Cash,2000
+EXP0299,EMP113,IT,Transport,11335,2026-05-20,Yes,Approved,Cash,2000
+EXP0300,EMP101,Finance,Accommodation,10167,2026-04-06,Yes,Pending,Credit Card,10000
+EXP0301,EMP126,Sales,Office Supplies,17384,2026-11-24,Yes,Approved,Cash,5000
+EXP0302,EMP109,Sales,Travel,11103,2026-04-05,No,Pending,Debit Card,15000
+EXP0303,EMP129,Finance,Transport,11301,2026-05-01,Yes,Rejected,Cash,2000
+EXP0304,EMP142,Finance,Travel,8243,2026-05-14,Yes,Pending,Debit Card,15000
+EXP0305,EMP126,Marketing,Accommodation,10690,2026-03-23,Yes,Rejected,Debit Card,10000
+EXP0306,EMP115,HR,Accommodation,4876,2026-11-11,Yes,Approved,Cash,10000
+EXP0307,EMP127,Marketing,Office Supplies,15928,2026-07-11,Yes,Rejected,Credit Card,5000
+EXP0308,EMP106,Marketing,Food,15139,2026-11-02,Yes,Approved,Credit Card,3000
+EXP0309,EMP104,Marketing,Office Supplies,17063,2026-02-27,Yes,Rejected,Credit Card,5000
+EXP0310,EMP134,Sales,Food,4308,2026-06-17,Yes,Rejected,Cash,3000
+EXP0311,EMP133,Sales,Transport,2323,2026-02-16,Yes,Rejected,Debit Card,2000
+EXP0312,EMP104,Marketing,Transport,15651,2026-10-16,Yes,Approved,Cash,2000
+EXP0313,EMP117,IT,Travel,7640,2026-07-22,Yes,Pending,Debit Card,15000
+EXP0314,EMP135,IT,Accommodation,2761,2026-02-02,No,Approved,Credit Card,10000
+EXP0315,EMP112,HR,Accommodation,14274,2026-07-29,Yes,Approved,Debit Card,10000
+EXP0316,EMP106,Marketing,Transport,4857,2026-07-12,Yes,Approved,Credit Card,2000
+EXP0317,EMP126,Marketing,Food,4672,2026-10-03,Yes,Pending,Credit Card,3000
+EXP0318,EMP130,Marketing,Travel,14397,2026-06-02,Yes,Pending,Credit Card,15000
+EXP0319,EMP110,Finance,Transport,6676,2026-06-27,No,Rejected,Credit Card,2000
+EXP0320,EMP140,IT,Travel,8386,2026-08-03,Yes,Pending,Cash,15000
+EXP0321,EMP139,IT,Travel,8519,2026-08-17,Yes,Approved,Debit Card,15000
+EXP0322,EMP114,IT,Food,5091,2026-10-04,Yes,Approved,Credit Card,3000
+EXP0323,EMP137,Marketing,Office Supplies,11007,2026-06-13,Yes,Pending,Cash,5000
+EXP0324,EMP127,Finance,Office Supplies,9516,2026-04-24,Yes,Rejected,Cash,5000
+EXP0325,EMP144,Sales,Food,18714,2026-11-17,Yes,Approved,Cash,3000
+EXP0326,EMP121,Sales,Transport,13877,2026-09-26,Yes,Approved,Credit Card,2000
+EXP0327,EMP116,HR,Office Supplies,10354,2026-08-31,Yes,Pending,Debit Card,5000
+EXP0328,EMP127,Sales,Travel,18761,2026-10-15,Yes,Approved,Credit Card,15000
+EXP0329,EMP122,IT,Accommodation,15238,2026-04-15,Yes,Pending,Cash,10000
+EXP0330,EMP118,Sales,Food,1795,2026-01-27,Yes,Pending,Cash,3000
+EXP0331,EMP131,HR,Office Supplies,11410,2026-04-22,Yes,Pending,Credit Card,5000
+EXP0332,EMP148,Sales,Food,8449,2026-03-02,Yes,Rejected,Credit Card,3000
+EXP0333,EMP136,Finance,Transport,9775,2026-05-03,Yes,Rejected,Cash,2000
+EXP0334,EMP117,Finance,Accommodation,17303,2026-06-07,Yes,Approved,Credit Card,10000
+EXP0335,EMP114,Finance,Transport,10753,2026-06-13,Yes,Rejected,Credit Card,2000
+EXP0336,EMP117,Marketing,Food,19637,2026-01-09,Yes,Approved,Debit Card,3000
+EXP0337,EMP122,HR,Food,12946,2026-04-11,Yes,Pending,Debit Card,3000
+EXP0338,EMP117,Sales,Office Supplies,16575,2026-06-22,Yes,Rejected,Debit Card,5000
+EXP0339,EMP147,Marketing,Food,16501,2026-03-13,Yes,Rejected,Cash,3000
+EXP0340,EMP103,IT,Travel,2089,2026-09-26,Yes,Approved,Credit Card,15000
+EXP0341,EMP146,HR,Food,799,2026-02-04,Yes,Approved,Debit Card,3000
+EXP0342,EMP141,Marketing,Travel,16333,2026-11-13,Yes,Pending,Credit Card,15000
+EXP0343,EMP127,IT,Office Supplies,1048,2026-10-10,Yes,Approved,Cash,5000
+EXP0344,EMP133,Sales,Accommodation,6374,2026-01-09,Yes,Pending,Cash,10000
+EXP0345,EMP113,Marketing,Food,17750,2026-05-04,Yes,Approved,Debit Card,3000
+EXP0346,EMP124,Sales,Transport,15540,2026-02-10,Yes,Rejected,Credit Card,2000
+EXP0347,EMP142,IT,Accommodation,3563,2026-02-11,Yes,Approved,Cash,10000
+EXP0348,EMP141,IT,Transport,6115,2026-01-29,Yes,Approved,Cash,2000
+EXP0349,EMP107,Marketing,Accommodation,1894,2026-10-17,Yes,Rejected,Cash,10000
+EXP0350,EMP103,IT,Transport,9687,2026-05-19,Yes,Rejected,Cash,2000
+EXP0351,EMP121,IT,Travel,7288,2026-04-02,Yes,Rejected,Debit Card,15000
+EXP0352,EMP111,Marketing,Travel,8379,2026-06-03,Yes,Approved,Cash,15000
+EXP0353,EMP125,HR,Office Supplies,3069,2026-06-19,Yes,Approved,Credit Card,5000
+EXP0354,EMP115,IT,Travel,11660,2026-08-12,Yes,Rejected,Cash,15000
+EXP0355,EMP102,Finance,Transport,15263,2026-06-17,Yes,Approved,Cash,2000
+EXP0356,EMP112,Marketing,Transport,12954,2026-08-10,Yes,Rejected,Debit Card,2000
+EXP0357,EMP106,Finance,Food,5553,2026-02-07,Yes,Rejected,Credit Card,3000
+EXP0358,EMP124,IT,Transport,3498,2026-06-12,Yes,Approved,Debit Card,2000
+EXP0359,EMP107,HR,Accommodation,3360,2026-05-19,Yes,Approved,Cash,10000
+EXP0360,EMP127,IT,Office Supplies,1360,2026-09-20,Yes,Rejected,Credit Card,5000
+EXP0361,EMP121,Sales,Office Supplies,904,2026-11-03,Yes,Approved,Credit Card,5000
+EXP0362,EMP137,Marketing,Office Supplies,6056,2026-05-05,Yes,Pending,Credit Card,5000
+EXP0363,EMP118,Sales,Accommodation,5281,2026-06-04,Yes,Approved,Debit Card,10000
+EXP0364,EMP131,IT,Transport,12333,2026-06-03,Yes,Pending,Cash,2000
+EXP0365,EMP140,HR,Transport,15503,2026-11-01,Yes,Approved,Credit Card,2000
+EXP0366,EMP140,Sales,Transport,11298,2026-06-20,Yes,Approved,Cash,2000
+EXP0367,EMP120,Finance,Office Supplies,7081,2026-03-11,Yes,Pending,Debit Card,5000
+EXP0368,EMP148,Sales,Accommodation,19370,2026-05-30,Yes,Approved,Debit Card,10000
+EXP0369,EMP124,IT,Accommodation,18976,2026-07-21,Yes,Rejected,Credit Card,10000
+EXP0370,EMP147,Sales,Office Supplies,7369,2026-01-14,Yes,Approved,Cash,5000
+EXP0371,EMP144,Sales,Travel,5060,2026-07-29,Yes,Pending,Debit Card,15000
+EXP0372,EMP125,IT,Food,15215,2026-08-05,No,Approved,Cash,3000
+EXP0373,EMP133,Sales,Transport,18314,2026-10-01,Yes,Approved,Cash,2000
+EXP0374,EMP141,IT,Office Supplies,4083,2026-11-01,Yes,Rejected,Cash,5000
+EXP0375,EMP142,Marketing,Accommodation,1951,2026-03-27,Yes,Rejected,Cash,10000
+EXP0376,EMP128,IT,Transport,845,2026-06-19,Yes,Pending,Cash,2000
+EXP0377,EMP138,Marketing,Office Supplies,7742,2026-10-13,Yes,Approved,Debit Card,5000
+EXP0378,EMP110,Finance,Office Supplies,1304,2026-09-14,Yes,Approved,Debit Card,5000
+EXP0379,EMP147,HR,Travel,11914,2026-03-01,Yes,Approved,Credit Card,15000
+EXP0380,EMP123,Sales,Office Supplies,3698,2026-09-05,Yes,Rejected,Debit Card,5000
+EXP0381,EMP120,IT,Accommodation,4271,2026-02-04,Yes,Approved,Cash,10000
+EXP0382,EMP148,HR,Travel,17408,2026-03-26,Yes,Pending,Debit Card,15000
+EXP0383,EMP130,HR,Office Supplies,13772,2026-08-07,Yes,Pending,Cash,5000
+EXP0384,EMP102,Marketing,Transport,6965,2026-07-22,Yes,Approved,Debit Card,2000
+EXP0385,EMP114,Finance,Travel,2550,2026-04-20,Yes,Rejected,Credit Card,15000
+EXP0386,EMP113,Sales,Accommodation,4234,2026-06-16,Yes,Approved,Cash,10000
+EXP0387,EMP125,Marketing,Accommodation,13362,2026-11-02,Yes,Approved,Debit Card,10000
+EXP0388,EMP112,Finance,Transport,19838,2026-11-13,Yes,Pending,Debit Card,2000
+EXP0389,EMP120,IT,Travel,6498,2026-05-03,Yes,Pending,Cash,15000
+EXP0390,EMP139,HR,Transport,19335,2026-08-03,Yes,Pending,Debit Card,2000
+EXP0391,EMP112,Marketing,Office Supplies,5967,2026-11-27,Yes,Pending,Credit Card,5000
+EXP0392,EMP140,IT,Accommodation,12264,2026-08-19,No,Approved,Credit Card,10000
+EXP0393,EMP136,Marketing,Food,16719,2026-07-16,Yes,Approved,Debit Card,3000
+EXP0394,EMP111,IT,Transport,19026,2026-09-08,Yes,Pending,Debit Card,2000
+EXP0395,EMP115,Marketing,Travel,9959,2026-05-21,Yes,Approved,Cash,15000
+EXP0396,EMP133,IT,Transport,19266,2026-10-09,Yes,Rejected,Debit Card,2000
+EXP0397,EMP149,Sales,Office Supplies,18402,2026-01-22,Yes,Approved,Credit Card,5000
+EXP0398,EMP103,Sales,Food,9111,2026-06-02,Yes,Pending,Debit Card,3000
+EXP0399,EMP114,Marketing,Travel,11989,2026-05-02,Yes,Rejected,Cash,15000
+EXP0400,EMP140,HR,Transport,7270,2026-03-26,Yes,Pending,Cash,2000
+EXP0401,EMP118,Marketing,Accommodation,18154,2026-09-30,Yes,Rejected,Debit Card,10000
+EXP0402,EMP118,Marketing,Accommodation,3620,2026-10-21,Yes,Approved,Credit Card,10000
+EXP0403,EMP145,HR,Accommodation,8681,2026-03-06,Yes,Approved,Credit Card,10000
+EXP0404,EMP110,Marketing,Transport,9305,2026-09-08,Yes,Approved,Debit Card,2000
+EXP0405,EMP150,IT,Travel,13700,2026-11-21,Yes,Approved,Cash,15000
+EXP0406,EMP132,Finance,Accommodation,19569,2026-08-21,Yes,Rejected,Credit Card,10000
+EXP0407,EMP143,Finance,Transport,2575,2026-11-22,Yes,Approved,Credit Card,2000
+EXP0408,EMP132,Finance,Transport,11079,2026-04-19,Yes,Approved,Cash,2000
+EXP0409,EMP137,Sales,Office Supplies,11763,2026-03-08,Yes,Pending,Credit Card,5000
+EXP0410,EMP130,IT,Travel,4571,2026-11-17,No,Pending,Debit Card,15000
+EXP0411,EMP128,HR,Transport,4822,2026-01-01,Yes,Approved,Credit Card,2000
+EXP0412,EMP142,Finance,Accommodation,8704,2026-02-17,Yes,Rejected,Cash,10000
+EXP0413,EMP126,Finance,Food,8172,2026-01-27,Yes,Pending,Cash,3000
+EXP0414,EMP114,Sales,Travel,3053,2026-01-01,Yes,Pending,Cash,15000
+EXP0415,EMP101,Finance,Transport,4451,2026-01-05,No,Approved,Cash,2000
+EXP0416,EMP105,HR,Food,13052,2026-09-02,Yes,Pending,Credit Card,3000
+EXP0417,EMP120,HR,Accommodation,13041,2026-07-08,Yes,Pending,Cash,10000
+EXP0418,EMP134,Marketing,Food,777,2026-02-05,Yes,Pending,Debit Card,3000
+EXP0419,EMP141,HR,Accommodation,13990,2026-04-20,Yes,Approved,Credit Card,10000
+EXP0420,EMP109,IT,Travel,19819,2026-02-21,Yes,Approved,Debit Card,15000
+EXP0421,EMP116,Finance,Accommodation,3260,2026-03-13,Yes,Rejected,Cash,10000
+EXP0422,EMP150,IT,Office Supplies,10384,2026-05-26,Yes,Rejected,Cash,5000
+EXP0423,EMP119,IT,Food,8342,2026-07-20,Yes,Pending,Credit Card,3000
+EXP0424,EMP139,IT,Transport,17810,2026-11-23,Yes,Pending,Debit Card,2000
+EXP0425,EMP125,Marketing,Accommodation,14290,2026-03-09,Yes,Rejected,Credit Card,10000
+EXP0426,EMP102,Marketing,Transport,2712,2026-02-07,Yes,Pending,Credit Card,2000
+EXP0427,EMP133,Finance,Travel,16918,2026-07-23,Yes,Approved,Cash,15000
+EXP0428,EMP141,Marketing,Transport,18117,2026-02-12,Yes,Approved,Credit Card,2000
+EXP0429,EMP133,HR,Accommodation,5591,2026-02-10,Yes,Approved,Cash,10000
+EXP0430,EMP145,Sales,Travel,8319,2026-06-08,Yes,Pending,Debit Card,15000
+EXP0431,EMP140,Marketing,Travel,2303,2026-08-21,Yes,Rejected,Cash,15000
+EXP0432,EMP101,HR,Food,871,2026-03-03,Yes,Approved,Cash,3000
+EXP0433,EMP111,Finance,Office Supplies,4659,2026-05-13,Yes,Approved,Cash,5000
+EXP0434,EMP122,Sales,Travel,9412,2026-01-16,Yes,Approved,Cash,15000
+EXP0435,EMP105,Sales,Office Supplies,15415,2026-11-18,Yes,Pending,Debit Card,5000
+EXP0436,EMP124,HR,Office Supplies,8859,2026-03-27,Yes,Rejected,Cash,5000
+EXP0437,EMP148,Marketing,Travel,584,2026-04-27,Yes,Pending,Credit Card,15000
+EXP0438,EMP124,Sales,Travel,5417,2026-08-30,Yes,Pending,Cash,15000
+EXP0439,EMP121,HR,Transport,14139,2026-04-25,No,Approved,Debit Card,2000
+EXP0440,EMP124,IT,Travel,16950,2026-10-20,Yes,Pending,Credit Card,15000
+EXP0441,EMP103,Sales,Food,2758,2026-09-22,Yes,Approved,Debit Card,3000
+EXP0442,EMP136,Sales,Accommodation,761,2026-02-14,Yes,Approved,Cash,10000
+EXP0443,EMP116,Sales,Accommodation,12567,2026-11-15,Yes,Approved,Credit Card,10000
+EXP0444,EMP110,IT,Office Supplies,13936,2026-05-06,Yes,Rejected,Debit Card,5000
+EXP0445,EMP101,Sales,Travel,10576,2026-06-21,Yes,Rejected,Credit Card,15000
+EXP0446,EMP104,HR,Transport,9669,2026-09-09,Yes,Pending,Cash,2000
+EXP0447,EMP130,IT,Transport,19530,2026-07-10,Yes,Pending,Cash,2000
+EXP0448,EMP138,Marketing,Transport,2540,2026-02-08,Yes,Pending,Credit Card,2000
+EXP0449,EMP121,Sales,Accommodation,11190,2026-05-14,Yes,Approved,Credit Card,10000
+EXP0450,EMP109,Marketing,Travel,4070,2026-04-14,Yes,Pending,Debit Card,15000
+EXP0451,EMP127,IT,Transport,18061,2026-06-10,Yes,Pending,Debit Card,2000
+EXP0452,EMP117,IT,Accommodation,3462,2026-08-26,Yes,Rejected,Debit Card,10000
+EXP0453,EMP114,Finance,Office Supplies,5360,2026-01-21,Yes,Pending,Debit Card,5000
+EXP0454,EMP104,Finance,Transport,9025,2026-09-20,Yes,Pending,Credit Card,2000
+EXP0455,EMP136,Marketing,Transport,8687,2026-08-20,Yes,Pending,Credit Card,2000
+EXP0456,EMP104,HR,Travel,4783,2026-01-07,Yes,Approved,Debit Card,15000
+EXP0457,EMP138,Finance,Travel,2957,2026-10-26,Yes,Pending,Credit Card,15000
+EXP0458,EMP106,Finance,Transport,4514,2026-03-07,Yes,Approved,Credit Card,2000
+EXP0459,EMP128,Sales,Food,16757,2026-10-21,Yes,Rejected,Debit Card,3000
+EXP0460,EMP114,HR,Food,9510,2026-07-01,Yes,Pending,Credit Card,3000
+EXP0461,EMP140,HR,Office Supplies,10170,2026-11-14,Yes,Rejected,Debit Card,5000
+EXP0462,EMP118,Sales,Travel,4996,2026-02-14,Yes,Rejected,Cash,15000
+EXP0463,EMP135,IT,Food,13033,2026-11-19,Yes,Approved,Debit Card,3000
+EXP0464,EMP123,Marketing,Office Supplies,16962,2026-09-06,Yes,Approved,Credit Card,5000
+EXP0465,EMP139,HR,Travel,1460,2026-06-13,Yes,Approved,Credit Card,15000
+EXP0466,EMP123,Marketing,Transport,8127,2026-09-29,No,Pending,Credit Card,2000
+EXP0467,EMP135,IT,Food,7689,2026-05-17,Yes,Approved,Debit Card,3000
+EXP0468,EMP116,Marketing,Food,10920,2026-04-01,Yes,Rejected,Debit Card,3000
+EXP0469,EMP146,Finance,Office Supplies,19100,2026-01-15,Yes,Rejected,Credit Card,5000
+EXP0470,EMP120,HR,Transport,16570,2026-10-05,Yes,Pending,Credit Card,2000
+EXP0471,EMP102,Marketing,Office Supplies,16162,2026-04-23,Yes,Rejected,Credit Card,5000
+EXP0472,EMP146,HR,Food,11103,2026-06-24,Yes,Pending,Cash,3000
+EXP0473,EMP134,Finance,Food,2876,2026-02-26,Yes,Rejected,Debit Card,3000
+EXP0474,EMP122,Finance,Office Supplies,11071,2026-02-21,Yes,Pending,Cash,5000
+EXP0475,EMP132,Finance,Transport,6208,2026-11-24,Yes,Rejected,Cash,2000
+EXP0476,EMP115,Marketing,Office Supplies,6245,2026-07-02,Yes,Rejected,Cash,5000
+EXP0477,EMP112,IT,Accommodation,19270,2026-03-07,Yes,Rejected,Credit Card,10000
+EXP0478,EMP121,Marketing,Food,7738,2026-11-05,Yes,Pending,Debit Card,3000
+EXP0479,EMP148,IT,Food,8298,2026-06-19,Yes,Approved,Credit Card,3000
+EXP0480,EMP147,Finance,Travel,15135,2026-11-24,Yes,Pending,Credit Card,15000
+EXP0481,EMP117,IT,Travel,541,2026-06-29,Yes,Approved,Cash,15000
+EXP0482,EMP127,Sales,Transport,12909,2026-03-27,Yes,Approved,Credit Card,2000
+EXP0483,EMP142,HR,Transport,5829,2026-10-23,Yes,Pending,Debit Card,2000
+EXP0484,EMP117,IT,Travel,2931,2026-06-13,Yes,Approved,Credit Card,15000
+EXP0485,EMP106,Finance,Travel,19965,2026-10-08,No,Approved,Cash,15000
+EXP0486,EMP142,HR,Travel,14727,2026-08-09,Yes,Pending,Debit Card,15000
+EXP0487,EMP127,Marketing,Food,18198,2026-04-08,Yes,Approved,Debit Card,3000
+EXP0488,EMP104,Sales,Food,19235,2026-02-19,Yes,Approved,Credit Card,3000
+EXP0489,EMP101,Sales,Travel,3371,2026-07-04,Yes,Rejected,Cash,15000
+EXP0490,EMP113,IT,Office Supplies,1343,2026-09-03,Yes,Rejected,Debit Card,5000
+EXP0491,EMP108,Finance,Travel,13524,2026-08-31,Yes,Rejected,Debit Card,15000
+EXP0492,EMP135,Sales,Travel,6558,2026-11-25,Yes,Approved,Debit Card,15000
+EXP0493,EMP103,Finance,Food,14909,2026-08-17,Yes,Pending,Debit Card,3000
+EXP0494,EMP110,IT,Office Supplies,3308,2026-02-01,Yes,Rejected,Debit Card,5000
+EXP0495,EMP136,IT,Office Supplies,13184,2026-04-27,Yes,Approved,Cash,5000
+EXP0496,EMP116,Sales,Transport,10292,2026-10-21,Yes,Rejected,Credit Card,2000
+EXP0497,EMP134,Marketing,Office Supplies,5331,2026-10-20,Yes,Approved,Credit Card,5000
+EXP0498,EMP113,HR,Food,1898,2026-04-19,Yes,Rejected,Debit Card,3000
+EXP0499,EMP110,Marketing,Food,8950,2026-11-18,Yes,Rejected,Credit Card,3000
+EXP0500,EMP136,Sales,Travel,18589,2026-07-18,Yes,Approved,Cash,15000
+EXP0501,EMP126,Marketing,Accommodation,16012,2026-09-21,Yes,Rejected,Credit Card,10000
+EXP0502,EMP120,HR,Transport,16570,2026-10-05,Yes,Pending,Credit Card,2000
+EXP0503,EMP138,Marketing,Transport,2540,2026-02-08,Yes,Pending,Credit Card,2000
+EXP0504,EMP108,Sales,Transport,3082,2026-10-02,Yes,Rejected,Cash,2000
+EXP0505,EMP145,HR,Accommodation,8681,2026-03-06,Yes,Approved,Credit Card,10000
+EXP0506,EMP107,HR,Accommodation,3360,2026-05-19,Yes,Approved,Cash,10000
+EXP0507,EMP140,IT,Travel,8386,2026-08-03,Yes,Pending,Cash,15000
+EXP0508,EMP126,Sales,Office Supplies,17384,2026-11-24,Yes,Approved,Cash,5000
+EXP0509,EMP104,IT,Office Supplies,9719,2026-06-30,Yes,Rejected,Cash,5000
+EXP0510,EMP118,Marketing,Accommodation,18154,2026-09-30,Yes,Rejected,Debit Card,10000
+EXP0511,EMP147,Sales,Office Supplies,1931,2026-03-26,Yes,Rejected,Cash,5000
+EXP0512,EMP128,Finance,Travel,10778,2026-11-02,Yes,Rejected,Credit Card,15000
