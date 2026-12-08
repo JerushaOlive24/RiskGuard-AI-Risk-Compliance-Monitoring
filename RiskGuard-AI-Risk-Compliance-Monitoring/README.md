@@ -97,4 +97,4 @@ See [AI_Governance_and_Risk_Assessment.md](documentation/AI_Governance_and_Risk_
 - Add Power BI integration and richer reporting.
 
 ## Author
-Add your name, LinkedIn and GitHub profile here.
+JerushaOlive
